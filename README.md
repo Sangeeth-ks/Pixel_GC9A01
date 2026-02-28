@@ -193,9 +193,9 @@ The two files are **intentionally decoupled**:
 
 ```
 ┌──────────────────────────────────────────────┐
-│                  GC9A01                       │
+│                  GC9A01                      │
 │                                              │
-│  begin()   ──► _open_spi()                  │
+│  begin()   ──► _open_spi()                   │
 │                _open_gpio()                  │
 │                _hard_reset()                 │
 │                _init_sequence()   (50+ cmds) │
@@ -242,7 +242,7 @@ lgpio.gpio_claim_output(chip, pin, initial_level, 0)
 
 ```
 ┌─────────────────────────────────────────────────────┐
-│               EmotionController                      │
+│               EmotionController                     │
 │                                                     │
 │  Public emotion methods:                            │
 │    neutral()  happy()   excited()  curious()        │
